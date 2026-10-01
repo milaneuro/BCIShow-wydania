@@ -7,8 +7,8 @@ i opisem: data wydania, zawartość wersji i zmiany. Wydania publikuje
 automatycznie repozytorium `milaneuro/BCIShow` po oznaczeniu wersji tagiem
 `vX.Y.Z`; niczego tu nie wgrywa się ręcznie.
 
-Plik `releases.yaml` to kopia inwentarza wszystkich wersji, aktualizowana
-przy każdym wydaniu.
+Do każdego wydania dołączony jest `releases.yaml` — inwentarz wszystkich
+wersji w chwili tego wydania.
 
 ## Licencja a wersje
 
